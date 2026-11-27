@@ -137,12 +137,12 @@
 						<p class="entry-org">㈜퍼즐에이아이</p>
 						<p class="entry-summary">STT·LLM 기반 의료 서비스(AI 진료기록, 의료진용 모바일 앱, 임베디드 SDK)의 클라이언트·백엔드·인프라 개발과 병원 서버 운영을 담당하며, 서버파트를 리딩하고 있습니다.</p>
 						<p class="entry-label">기술 스택</p>
-						<p class="entry-stack">Spring Boot(Java) · Vue3 · TypeScript · Android/iOS 웹뷰 하이브리드 앱 · Python(PyQt6 · FastAPI) · MySQL · Docker · Nginx · Traefik · Ubuntu · AWS · STT Gateway(WebSocket) · LLM 프롬프트 템플릿(Gemma4) · Soniox API</p>
+						<p class="entry-stack">Spring Boot(Java) · Vue3 · TypeScript · Android/iOS 웹뷰 하이브리드 앱 · Python(PyQt6 · FastAPI) · MySQL · Docker · Nginx · Traefik · Ubuntu · AWS · STT Gateway(WebSocket) · LLM 프롬프트 템플릿 · Soniox API</p>
 						<p class="entry-label">주요 업무</p>
 						<ul class="entry-list">
 							<li>AI 진료기록 서비스 2.0: 병원별 EMR 연동 Agent 개발과 현장 구축·시연(대학병원 2곳), Mac 클라이언트 유지보수</li>
 							<li>의사·간호사용 의료 모바일 앱(Android/iOS) 프론트 개발과 스토어 배포, MQTT 기반 병실 환자 요청·알림 기능, 병원별 서버 설정·외부 고객사 계정 연동·실시간 번역 기능 도입</li>
-							<li>진료기록·LLM 요약 백엔드(Spring Boot) API 개발, 프롬프트 템플릿 설계·검수, LLM 모델 교체(gpt-oss 120B → Gemma4) 계획·이관</li>
+							<li>진료기록·LLM 요약 백엔드(Spring Boot) API 개발, 프롬프트 템플릿 설계·검수, LLM 서빙 모델 교체 계획·이관</li>
 							<li>차세대 EMR 임베디드 STT/LLM SDK PoC 담당: 샘플 클라이언트·개발 매뉴얼 작성, PoC 서버 구축과 모델 업데이트</li>
 							<li>해외(일본) 병원 시스템용 JS SDK 패키징·연동 문서 제공과 기술 지원, 실시간 음성 통번역 서비스 도입·운영</li>
 							<li>병원 서버 구축·운영: Docker 기반 STT/LLM/DB/Gateway 설치, 장애 분석, 보안 점검, SSL 갱신 자동화, DB 이중화 운영</li>
@@ -272,7 +272,7 @@
 						<ul class="entry-list">
 							<li>병원 제공 시나리오(라벨 선택 항목·SOAP 입력·혼합 구성) 기반 전용 샘플 클라이언트와 개발 매뉴얼 작성·전달</li>
 							<li>SDK 연결 방식 개선(STT 시작 시점 서버 연결), 마이크 장치 선택, 서버 무응답 안내 등 안정성 개선</li>
-							<li>PoC 서버 설치 작업계획서 작성 및 LLM 모델 업데이트(Gemma4) 수행</li>
+							<li>PoC 서버 설치 작업계획서 작성 및 LLM 모델 업데이트 수행</li>
 							<li>병원 IT 부서·사내 사업기획 부서와 일정·요구사항 조율</li>
 						</ul>
 					</article>
@@ -340,12 +340,12 @@
 						<h4 class="entry-title">진료기록 · LLM 요약 백엔드 API</h4>
 						<p class="entry-org">Spring Boot 백엔드 · LLM 프롬프트 템플릿 설계</p>
 						<p class="entry-label">기술 스택</p>
-						<p class="entry-stack">Spring Boot(Java) · MySQL · LLM 프롬프트 템플릿 · Gemma4 · vLLM</p>
+						<p class="entry-stack">Spring Boot(Java) · MySQL · LLM 프롬프트 템플릿 · 오픈소스 LLM · vLLM</p>
 						<p class="entry-label">주요 내용</p>
 						<ul class="entry-list">
 							<li>기록 조회·기간 검색 API 개발, 레포 구조 정리(프론트 분리)</li>
 							<li>프롬프트 템플릿 설계·검수: 환자명/환자번호 추출 정확도 개선(테스트 케이스 20종), 날짜 등 비판정 슬롯은 서버에서 치환하도록 설계</li>
-							<li>LLM 모델 교체(gpt-oss 120B → Gemma4 26B/31B) 작업계획서 작성과 설정 이관</li>
+							<li>LLM 서빙 모델 교체 작업계획서 작성과 기능별 모델 설정 이관</li>
 							<li>Java 25(LTS) · Spring Boot 4 보안 업그레이드 계획 수립</li>
 						</ul>
 					</article>
@@ -502,7 +502,7 @@
 						<ul class="tag-list">
 							<li class="tag tag-main">STT Gateway (WebSocket)</li>
 							<li class="tag tag-main">LLM 프롬프트 템플릿 설계</li>
-							<li class="tag">Gemma4 · vLLM 서버 운영</li>
+							<li class="tag">오픈소스 LLM · vLLM 서버 운영</li>
 							<li class="tag">Soniox 음성인식 · 번역 API</li>
 							<li class="tag">TTS</li>
 							<li class="tag">OpenCV 화면 자동화</li>
